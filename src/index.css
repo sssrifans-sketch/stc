@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-stc-purple: #4F2D7F;
+  --color-stc-pink: #FF00FF;
+  --color-stc-gray: #F4F4F4;
+}
+
+body {
+  @apply bg-stc-gray text-gray-900;
+  direction: rtl;
+}
+
